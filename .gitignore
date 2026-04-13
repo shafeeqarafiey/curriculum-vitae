@@ -1,0 +1,19 @@
+# Environment files
+.env
+.env.local
+
+# Build directories
+dist/
+build/
+
+# IDE files
+.vscode/
+.idea/
+
+# Large files
+*.pdf
+*.zip
+
+# System files
+.DS_Store
+Thumbs.db
